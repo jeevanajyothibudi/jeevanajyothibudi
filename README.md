@@ -1,81 +1,71 @@
-
-<h1 align="center">Hi 👋, I'm Jeevana Jyothi Budi</h1>
-<h3 align="center">Aspiring Software Developer | Java & Python Enthusiast</h3>
+<h1 align="center">Hi, I'm Jeevana 👋</h1>
+<h3 align="center">Full-Stack Developer in the making | Python • React • Java • Spring Boot /h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer+in+Progress;Python+%7C+AI%2FML+Enthusiast;Building+Projects+and+Learning+Every+Day" />
+  <a href="https://linkedin.com/in/jeevanajyothi28"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:budijyothi5648@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
----
+## 🙋‍♀️ About Me
 
-## 👩‍💻 About Me
+```js
+const jeevana = {
+    pronouns: "She/Her",
+    location: "Vizianagaram, Andhra Pradesh, India 🇮🇳",
+    education: "B.Tech ECE, GVP College of Engineering for Women (2026)",
+    currentFocus: "Full-stack apps with Java Spring Boot & Python Flask 🔭",
+    learning: ["Python in depth", "Open-source contributions"],
+    interests: ["Backend Development", "REST APIs", "Data Analytics"],
+    lookingFor: "Entry-level Software / Java / Frontend Developer roles 💼",
+    motto: "ECE taught me how things work. Code lets me build them.",
 
-- 🎓 2026 Electronics and Communication Engineering Graduate.
-- 💻 Interested in Software Development and Backend Engineering.
-- ☕ Practicing Java, OOPs and Data Structures & Algorithms.
-- 🐍 Learning Python and exploring AI/ML.
-- 🚀 Building real-world projects to improve my development skills.
-- 🌱 Always curious to learn new technologies.
-
----
+    lifeLoop: function () {
+        while (alive) {
+            learn();
+            build();
+            debug();
+            repeat();
+        }
+    }
+};
+```
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp" />
-</p>
-
-### Web Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript" />
-</p>
-
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea" />
-</p>
-
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 🚀 Featured Projects
 
-### 🔍 Scam Detector
-An AI-powered scam detection application that analyzes suspicious messages using a weighted rule engine and Gemini AI.
+| Project | What it does | Stack |
+|---|---|---|
+| **AI-Powered Job Search Assistant** | 28+ REST endpoints, weighted job matching, LLM-generated cover letters | Java, Spring Boot, Spring Security, JPA, MySQL |
+| **Nutrition Tracker** | Track meals and nutrition with 12+ reusable components | React, Context API, REST API |
+| **Fake News & Scam Detector** | Flags scam and fake forwards on WhatsApp to protect families | Python, FastAPI/Flask, OpenAI API, MongoDB, Twilio |
+| **Expense Tracker** | Budgets, analytics dashboard, CSV export | Flask, MySQL, SQLAlchemy, Chart.js |
+| **Supply Chain Analytics** | Delivery delay and profitability insights with an interactive dashboard | PostgreSQL, Pandas, Power BI |
 
-**Technologies:** Python, FastAPI, Gemini AI, Twilio, HTML, CSS, JavaScript.
-
-[View Project](https://github.com/jeevanajyothibudi/scam-detector)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jeevanajyothibudi&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanajyothibudi&layout=compact&theme=tokyonight" height="165"/>
-</p>
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jeevanajyothibudi&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jeevanajyothibudi&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanajyothibudi&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
----
+## 🏅 Certifications
+Java (GeeksforGeeks) • SQL (HackerRank) • Python Full Stack (EXCLER) • HTML/CSS (Great Learning) • Deloitte Data Analytics Simulation (Forage)
 
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/jeevanajyothi28/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/jeevanajyothibudi" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  ⭐ "Consistency is the key to becoming a better developer."
-</p>
-
+## 🤝 Let's Connect
+I'm open to fresher roles in software development. Reach me on LinkedIn or email.
