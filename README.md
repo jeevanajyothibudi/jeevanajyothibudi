@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jeevana 👋</h1>
+<h1 align="center">Hi, I'm Jeevana  Jyothi 👋</h1>
 <h3 align="center">Full-Stack Developer in the making | Python • React • Java • Spring Boot /h3>
 
 <p align="center">
