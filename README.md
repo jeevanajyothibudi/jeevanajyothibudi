@@ -22,7 +22,7 @@ const jeevana = {
     currentFocus: "Full-stack apps with Spring Boot & Flask 🔭",
     learning: ["Python in depth", "Open-source contributions"],
     interests: ["Backend Development", "REST APIs", "Data Analytics"],
-    lookingFor: "Entry-level Software / Java / Frontend Developer roles 💼",
+    lookingFor: "Entry-level Software / Python Developer / Frontend Developer roles 💼",
     motto: "Engineer by degree, developer by choice ^_^",
 
     lifeLoop: function () {
@@ -48,8 +48,6 @@ const jeevana = {
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **⚙️ Backend**<br>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -68,17 +66,6 @@ const jeevana = {
 
 ![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
 
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🤖 **AI Job Search Assistant** | 28+ REST endpoints, weighted job matching, LLM cover letters | Java, Spring Boot, Spring Security, JPA, MySQL |
-| 🥗 **Nutrition Tracker** | Meal and nutrition tracking, 12+ reusable components | React, Context API, REST API |
-| 🛡️ **Fake News & Scam Detector** | Flags WhatsApp scam forwards to protect families | Python, FastAPI/Flask, OpenAI API, MongoDB, Twilio |
-| 💰 **Expense Tracker** | Budgets, analytics dashboard, CSV export | Flask, MySQL, SQLAlchemy, Chart.js |
-| 📦 **Supply Chain Analytics** | Delivery delay and profit insights dashboard | PostgreSQL, Pandas, Power BI |
-
-![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
 
 ## 📊 GitHub Statistics
 
