@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6FB5,100:7B42F6&height=220&section=header&text=Jeevana%20Jyothi&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Java%20%7C%20Python%20%7C%20React&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6FB5,100:7B42F6&height=220&section=header&text=Jeevana%20Jyothi&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20Python%20%7C%20React&descAlignY=58&descSize=18" width="100%"/>
 
 <div align="center">
 
@@ -19,7 +19,7 @@ const jeevana = {
     pronouns: "She/Her",
     location: "Vizianagaram, Andhra Pradesh, India 🇮🇳",
     education: "B.Tech ECE @ GVP College of Engineering for Women (2026)",
-    currentFocus: "Full-stack apps with Spring Boot & Flask 🔭",
+    currentFocus: "Full-stack apps with Flask 🔭",
     learning: ["Python in depth", "Open-source contributions"],
     interests: ["Backend Development", "REST APIs", "Data Analytics"],
     lookingFor: "Entry-level Software / Python Developer / Frontend Developer roles 💼",
