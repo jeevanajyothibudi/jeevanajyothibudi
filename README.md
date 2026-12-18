@@ -32,7 +32,7 @@
 <!-- About Me Section -->
 ### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> About Me
 
-<img align="right" alt="Animated coding girl facing left" width="240" src="assets/coding-girl-typing.gif" />
+<img align="right" alt="Animated coding girl facing left" width="240" src="assets/coding-girl-workspace.gif" />
 
 ```javascript
 const jeevana = {
