@@ -15,9 +15,7 @@
 
 ## 👩‍💻 About Me
 
-<table>
-<tr>
-<td valign="top">
+<img align="right" src="assets/coding-girl-typing.gif" width="240" alt="Animated illustration of a woman typing code at her desk, facing left" />
 
 ```js
 const jeevana = {
@@ -46,12 +44,7 @@ const jeevana = {
 };
 ```
 
-</td>
-<td align="center" valign="middle" width="260">
-  <img src="assets/coding-girl-typing.gif" width="240" alt="Animated illustration of a woman typing code at her desk" />
-</td>
-</tr>
-</table>
+<br clear="both" />
 
 ![divider](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
 
