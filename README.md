@@ -89,7 +89,7 @@ Responsive hotel website with room listings, INR pricing and Andhra Pradesh cont
 
 ## 📊 GitHub Statistics
 
-[![Stats](https://github-readme-stats.vercel.app/api?username=jeevanajyothibudi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6FB5&icon_color=FF6FB5&text_color=FFFFFF&count_private=true&include_all_commits=true)](https://github.com/jeevanajyothibudi)
+[![Stats](https://github-readme-stats.vercel.app/api?username=jeevanajyothibudi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6FB5&icon_color=FF6FB5&text_color=FFFFFF)](https://github.com/jeevanajyothibudi)
 [![Streak](https://nirzak-streak-stats.vercel.app/?user=jeevanajyothibudi&theme=tokyonight&hide_border=true&background=0D1117&stroke=FF6FB5&ring=FF6FB5&fire=7B42F6&currStreakLabel=FF6FB5)](https://github.com/jeevanajyothibudi)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanajyothibudi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6FB5&text_color=FFFFFF)](https://github.com/jeevanajyothibudi)
