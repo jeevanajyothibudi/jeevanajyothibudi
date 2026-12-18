@@ -15,6 +15,10 @@
 
 ## 👩‍💻 About Me
 
+<table>
+<tr>
+<td valign="top">
+
 ```js
 const jeevana = {
     pronouns: "She/Her",
@@ -36,6 +40,13 @@ const jeevana = {
     }
 };
 ```
+
+</td>
+<td align="center" valign="middle" width="280">
+  <img src="assets/coding-girl-typing.gif" width="260" alt="Animated illustration of a woman typing code at her desk" />
+</td>
+</tr>
+</table>
 
 ![divider](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
 
