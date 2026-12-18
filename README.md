@@ -23,11 +23,16 @@
 const jeevana = {
     pronouns: "She/Her",
     location: "Vizianagaram, Andhra Pradesh, India 🇮🇳",
-    education: "B.Tech ECE @ GVP College of Engineering for Women (2026)",
+    education: "B.Tech ECE @ GVP College of Engineering " +
+               "for Women (2026)",
     currentFocus: "Full-stack apps with Flask 🔭",
     learning: ["Python in depth", "Open-source contributions"],
-    interests: ["Backend Development", "REST APIs", "Data Analytics", "AI/ML"],
-    lookingFor: "Entry-level Software / Python Developer / Frontend Developer roles 💼",
+    interests: [
+        "Backend Development", "REST APIs",
+        "Data Analytics", "AI/ML"
+    ],
+    lookingFor: "Entry-level Software / Python Developer / " +
+                "Frontend Developer roles 💼",
     motto: "Engineer by degree, developer by choice ^_^",
 
     lifeLoop: function () {
@@ -42,8 +47,8 @@ const jeevana = {
 ```
 
 </td>
-<td align="center" valign="middle" width="280">
-  <img src="assets/coding-girl-typing.gif" width="260" alt="Animated illustration of a woman typing code at her desk" />
+<td align="center" valign="middle" width="260">
+  <img src="assets/coding-girl-typing.gif" width="240" alt="Animated illustration of a woman typing code at her desk" />
 </td>
 </tr>
 </table>
