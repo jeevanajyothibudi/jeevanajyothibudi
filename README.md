@@ -30,19 +30,23 @@
 </div>
 
 <!-- About Me Section -->
-<img align="left" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
 ### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> About Me
+
+<img align="right" alt="Animated coding girl facing left" width="240" src="assets/coding-girl-typing.gif" />
 
 ```javascript
 const jeevana = {
     pronouns: "She/Her",
     location: "Vizianagaram, Andhra Pradesh, India 🇮🇳",
-    education: "B.Tech ECE @ GVP College of Engineering for Women (2026)",
+    education: "B.Tech ECE @ GVP College of Engineering " +
+               "for Women (2026)",
     currentFocus: "ScamGuard AI 🔭",
-    learning: ["Python in depth", "DSA", "Open-source contributions"],
-    interests: ["Backend Development", "REST APIs", "Data Analytics"],
-    lookingFor: "Entry-level Software / Python / Frontend Developer roles 💼",
+    learning: ["Python in depth", "DSA",
+               "Open-source contributions"],
+    interests: ["Backend Development", "REST APIs",
+                "Data Analytics"],
+    lookingFor: "Entry-level Software / Python / " +
+                "Frontend Developer roles 💼",
     motto: "Engineer by degree, developer by choice ^_^",
 
     lifeLoop: function() {
@@ -56,7 +60,7 @@ const jeevana = {
 };
 ```
 
-<br clear="left"/>
+<br clear="both"/>
 
 <!-- Wave Line -->
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -66,38 +70,30 @@ const jeevana = {
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td colspan="2" valign="top">
 
-#### 🔍 [ScamGuard AI](https://github.com/jeevanajyothibudi/REPO-NAME)
-Detects scam and phishing messages with a weighted rule engine, a trained ML classifier (TF-IDF + Naive Bayes) and Gemini AI. Includes a web frontend and a Telegram bot.
+#### 🛡️ [ScamGuard AI](https://github.com/jeevanajyothibudi/scam-detector)
+Detects scam and phishing messages through weighted rules, hybrid word- and character-level TF-IDF with Logistic Regression, and Gemini AI. Includes a web interface, a REST API and a Telegram bot.
 
-**Tech:** Python, FastAPI, scikit-learn, Gemini AI, Telegram Bot API
-
-</td>
-<td valign="top" width="50%">
-
-#### 📊 [Supply Chain Analytics](https://github.com/jeevanajyothibudi/REPO-NAME)
-Analysis of shipping delays and regional profitability: PostgreSQL, Pandas cleaning, then a Power BI star schema with DAX and a 3-page report.
-
-**Tech:** PostgreSQL, Python, Pandas, Power BI
+**Tech:** Python, FastAPI, scikit-learn, Gemini API, Neon PostgreSQL, Telegram Bot API
 
 </td>
 </tr>
 <tr>
 <td valign="top" width="50%">
 
-#### 💰 [Expense Tracker](https://github.com/jeevanajyothibudi/REPO-NAME)
-Full-stack app with authentication, budgets, income and expense tracking, charts and CSV export.
+#### 💼 [AI Job Search Assistant](https://github.com/jeevanajyothibudi/AI-Job-Search-Assistant)
+An in-development job search platform with user registration, login, JWT authentication and a protected profile endpoint. Job discovery, application tracking and AI recommendations are planned.
 
-**Tech:** Python, Flask, MySQL, SQLAlchemy, Bootstrap, Chart.js
+**Tech:** Python, FastAPI, SQLAlchemy, PostgreSQL, JWT
 
 </td>
 <td valign="top" width="50%">
 
-#### 📚 [Library Management System](https://github.com/jeevanajyothibudi/REPO-NAME)
-Java and MySQL application with stored procedures and an HTML/CSS frontend.
+#### 🏨 [Haven Stay — Responsive Hotel Website](https://github.com/jeevanajyothibudi/Responsive-Hotel-Website)
+Responsive hotel landing page with room listings, services, galleries, a hero slider and client-side booking date validation.
 
-**Tech:** Java, MySQL, HTML, CSS
+**Tech:** HTML5, CSS3, JavaScript, Bootstrap 5, Swiper
 
 </td>
 </tr>
